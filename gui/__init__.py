@@ -1,0 +1,1 @@
+"""Tkinter tabanlı grafik arayüz."""
