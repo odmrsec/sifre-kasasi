@@ -10,8 +10,7 @@ from pathlib import Path
 
 from gui.app import App
 
-# Kasa varsayılan olarak proje klasörünün DIŞINDA tutulur; böylece
-# yanlışlıkla GitHub'a yüklenmez.
+
 DEFAULT_VAULT = Path.home() / ".sifre_kasasi" / "vault.db"
 
 
